@@ -1,0 +1,18 @@
+# Too big for git: the model and the weights, see docs/training.md
+/model.bin
+/weights/
+*.safetensors
+
+# Build output
+/ocellus.exe
+/engine/target
+__pycache__/
+*.pyc
+
+# Logs and test output
+*.log
+/test/componentbench/repo/
+
+# Keys and local settings
+.env
+.env.*
