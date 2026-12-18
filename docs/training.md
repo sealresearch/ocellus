@@ -39,7 +39,7 @@ python training/pack.py full.pt model.bin vision=5 layers=4 mlp=4 heads=6 \
     tok=<tokenizer.json of Holo-3.1-0.8B>
 ```
 
-`full.pt` (1.7 GB, the trained weights) and `words.pt` (93 MB, the word table) aren't in this repository.
+`full.pt` (1.7 GB, the trained weights) and `words.pt` (93 MB, the word table) are too big for this repository. They're in `Sealresearch/ocellus-weights` on Hugging Face, which is private.
 
 ## The part that understands requests
 
