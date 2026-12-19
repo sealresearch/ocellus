@@ -39,10 +39,10 @@ python training/pack.py full.pt model.bin vision=5 layers=4 mlp=4 heads=6 \
     tok=<tokenizer.json of Holo-3.1-0.8B>
 ```
 
-Two files are too big for this repository:
+Two files are too big for this repository. Both are in `pytorch/` on the [model page](https://huggingface.co/Sealresearch/ocellus):
 
-- `full.pt` (1.7 GB) holds the trained weights. The same weights are public as `pytorch/model.safetensors` on the [model page](https://huggingface.co/Sealresearch/ocellus). To get `full.pt` from that file: `torch.save(safetensors.torch.load_file("model.safetensors"), "full.pt")`.
-- `words.pt` (93 MB) holds the word table, already rounded. It's only in the local `weights/` folder, so keep it. Without `words=`, `pack.py` makes a new table from `full.pt`, but that rounds the words a second time and is slightly less exact.
+- `full.pt` (1.7 GB) holds the trained weights. They're there as `model.safetensors`. To get `full.pt` from that file: `torch.save(safetensors.torch.load_file("model.safetensors"), "full.pt")`.
+- `words.pt` (93 MB) holds the word table, already rounded. Without `words=`, `pack.py` makes a new table from `full.pt`, but that rounds the words a second time and is slightly less exact.
 
 ## The part that understands requests
 
