@@ -124,6 +124,7 @@ Claude needed 1.7 s less per task (95% interval 0.8 to 2.6) and 0.66 rounds less
 - 278 of 278 means that the real rate on such tasks is above 98.7% with 97.5% certainty. It is not a proof of 100%.
 - **These are whole systems, not Ocellus against Dexter alone.** The planner, the program around it, the instruction and the computer differ from those in the published results. Dexter wasn't run here, and the publication does not say exactly what its time includes.
 - In the final GPT run five tasks stood still for more than five minutes, because OpenAI answered "model is at capacity". They passed, but they make the average 11.1 s; without them it is 5.1 s.
+- **The planner points too.** In a step it can name a thing, which Ocellus then finds, or give a position that it read from the picture itself. On the second 80 unseen tasks Claude used a name for 44% of the places and GPT for 52%. In the first run of the 278 that was 67% and 70%, after the improvements 44% and 52%. So these numbers say little about how well Ocellus alone finds things.
 - The first picture came with the task. In Claude Code that only happens if you add the picture yourself; otherwise the agent looks first, which costs one round.
 - The new scrolling and the sliders were tested in a real browser on Linux. On Windows only the tests that touch nothing were run.
 - The whole harder set was not run, only those 160 tasks.
