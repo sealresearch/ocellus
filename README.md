@@ -16,19 +16,21 @@ With Claude Opus 5.5 as the planner it passed 278 of 278 ComponentBench tasks, a
 ## Requirements
 
 - Windows, or Linux with X11
-- An NVIDIA RTX 30 series card or newer
-- Rust, to build the program
+- An NVIDIA RTX 30 series card or newer, with its normal driver
+- Rust, only to build the program yourself
 
 ## Getting started
 
-Build the program:
+1. Download the program for your system from [Releases](https://github.com/sealresearch/ocellus/releases/latest), or build it:
 
-```sh
-cd engine
-cargo build --release
-```
+   ```sh
+   cd engine
+   cargo build --release
+   ```
 
-Download `model.bin` from [Hugging Face](https://huggingface.co/Sealresearch/ocellus) and put it next to the program. Then:
+2. Download `model.bin` from [Hugging Face](https://huggingface.co/Sealresearch/ocellus) and put it next to the program.
+
+Then:
 
 ```sh
 ocellus find "the search field"          # where is it? Touches nothing
@@ -68,7 +70,7 @@ claude mcp add ocellus --scope user -- C:\path\to\ocellus.exe mcp
 
 ## Versions
 
-The source here is 0.2.0. It adds opening known apps by their Windows id, tags, and steps as JSON. [Kittiwake](https://github.com/sealresearch/kittiwake) uses this version. Hugging Face still has the 0.1.0 program; the model is the same.
+This is 0.2.0. It adds opening known apps by their Windows id, tags, and steps as JSON. [Kittiwake](https://github.com/sealresearch/kittiwake) uses this version. The model is the same as in 0.1.0.
 
 `model.bin` and the weights from before rounding are too big for git and aren't in this repository.
 
